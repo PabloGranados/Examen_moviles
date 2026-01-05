@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/margin_card"
+    android:layout_marginVertical="@dimen/spacing_xs"
+    app:cardCornerRadius="@dimen/card_corner_radius"
+    app:cardElevation="2dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="@dimen/padding_card">
+
+        <!-- Icono de ubicación -->
+        <ImageView
+            android:layout_width="@dimen/history_item_icon_size"
+            android:layout_height="@dimen/history_item_icon_size"
+            android:src="@drawable/ic_marker"
+            android:contentDescription="Ubicación"
+            android:padding="@dimen/spacing_xs" />
+
+        <!-- Información de ubicación -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="@dimen/spacing_small">
+
+            <!-- Coordenadas -->
+            <TextView
+                android:id="@+id/tvCoordinates"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.LocationTracker.Body"
+                android:textColor="?attr/colorOnSurface"
+                android:fontFamily="monospace"
+                tools:text="19.503890, -99.146576" />
+
+            <!-- Fecha y hora -->
+            <TextView
+                android:id="@+id/tvDateTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textAppearance="@style/TextAppearance.LocationTracker.Small"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                tools:text="05/01/2026 14:30:45" />
+
+            <!-- Precisión -->
+            <TextView
+                android:id="@+id/tvAccuracy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textAppearance="@style/TextAppearance.LocationTracker.Small"
+                android:textColor="?attr/colorOnSurfaceVariant"
+                tools:text="Precisión: ±5.2 m" />
+
+        </LinearLayout>
+
+        <!-- Número de índice / ID -->
+        <TextView
+            android:id="@+id/tvIndex"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.LocationTracker.Small"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:layout_marginEnd="@dimen/spacing_small"
+            tools:text="#15" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nombre de la aplicación -->
+    <string name="app_name">Location Tracker</string>
+    
+    <!-- Títulos de pantallas -->
+    <string name="title_main">Rastreo de Ubicación</string>
+    <string name="title_history">Historial de Ubicaciones</string>
+    <string name="title_settings">Configuración</string>
+    
+    <!-- Coordenadas -->
+    <string name="label_latitude">Latitud</string>
+    <string name="label_longitude">Longitud</string>
+    <string name="label_accuracy">Precisión</string>
+    <string name="label_altitude">Altitud</string>
+    <string name="label_speed">Velocidad</string>
+    <string name="label_coordinates">Coordenadas GPS</string>
+    <string name="format_coordinates">%1$.6f, %2$.6f</string>
+    <string name="format_accuracy">±%1$.1f m</string>
+    <string name="format_altitude">%1$.1f m</string>
+    <string name="format_speed">%1$.1f m/s</string>
+    <string name="no_location">Sin ubicación</string>
+    
+    <!-- Botones -->
+    <string name="btn_start_tracking">Iniciar Rastreo</string>
+    <string name="btn_stop_tracking">Detener Rastreo</string>
+    <string name="btn_view_history">Ver Historial</string>
+    <string name="btn_clear_history">Limpiar Historial</string>
+    <string name="btn_settings">Configuración</string>
+    <string name="btn_cancel">Cancelar</string>
+    <string name="btn_confirm">Confirmar</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="btn_ok">Aceptar</string>
+    
+    <!-- Estado del rastreo -->
+    <string name="tracking_status_active">Rastreo Activo</string>
+    <string name="tracking_status_inactive">Rastreo Inactivo</string>
+    <string name="tracking_status_error">Error en Rastreo</string>
+    
+    <!-- Intervalos de actualización -->
+    <string name="label_update_interval">Intervalo de actualización</string>
+    <string name="interval_10_seconds">10 segundos</string>
+    <string name="interval_60_seconds">60 segundos</string>
+    <string name="interval_5_minutes">5 minutos</string>
+    
+    <!-- Notificaciones -->
+    <string name="notification_title">Rastreo de Ubicación Activo</string>
+    <string name="notification_text">Actualizando cada %1$s</string>
+    <string name="notification_action_stop">Detener</string>
+    <string name="label_show_notification">Mostrar notificación</string>
+    
+    <!-- Temas -->
+    <string name="label_theme">Tema de la aplicación</string>
+    <string name="theme_guinda">Tema Guinda (IPN)</string>
+    <string name="theme_azul">Tema Azul (ESCOM)</string>
+    
+    <!-- Historial -->
+    <string name="history_empty">No hay ubicaciones registradas</string>
+    <string name="history_count">%1$d ubicaciones registradas</string>
+    <string name="history_item_date">Fecha: %1$s</string>
+    <string name="history_item_time">Hora: %1$s</string>
+    <string name="delete_all_title">Eliminar todo el historial</string>
+    <string name="delete_all_message">¿Estás seguro de que deseas eliminar todo el historial de ubicaciones? Esta acción no se puede deshacer.</string>
+    <string name="delete_single_title">Eliminar ubicación</string>
+    <string name="delete_single_message">¿Eliminar esta ubicación del historial?</string>
+    
+    <!-- Permisos -->
+    <string name="permission_required_title">Permisos requeridos</string>
+    <string name="permission_location_rationale">La aplicación necesita acceso a tu ubicación para rastrear y mostrar tu posición en el mapa.</string>
+    <string name="permission_background_rationale">Para continuar el rastreo cuando la aplicación está en segundo plano, se necesita el permiso de ubicación en segundo plano.</string>
+    <string name="permission_notification_rationale">Se necesita permiso para mostrar notificaciones del servicio de rastreo.</string>
+    <string name="permission_denied">Permiso denegado. Algunas funciones no estarán disponibles.</string>
+    <string name="permission_go_to_settings">Ir a Configuración</string>
+    
+    <!-- Errores -->
+    <string name="error_gps_disabled">GPS desactivado. Por favor actívalo para usar la aplicación.</string>
+    <string name="error_location_unavailable">No se pudo obtener la ubicación. Verifica que el GPS esté activo.</string>
+    <string name="error_service_failed">Error al iniciar el servicio de rastreo.</string>
+    <string name="error_general">Ha ocurrido un error: %1$s</string>
+    
+    <!-- Mensajes -->
+    <string name="msg_tracking_started">Rastreo iniciado</string>
+    <string name="msg_tracking_stopped">Rastreo detenido</string>
+    <string name="msg_history_cleared">Historial eliminado</string>
+    <string name="msg_location_saved">Ubicación guardada</string>
+    <string name="msg_theme_changed">Tema cambiado. Reinicia la app para ver los cambios.</string>
+    
+    <!-- Menú -->
+    <string name="menu_settings">Configuración</string>
+    <string name="menu_history">Historial</string>
+    <string name="menu_clear">Limpiar</string>
+    <string name="menu_about">Acerca de</string>
+    
+    <!-- About -->
+    <string name="about_title">Acerca de Location Tracker</string>
+    <string name="about_version">Versión 1.0</string>
+    <string name="about_description">Aplicación de rastreo de ubicación en tiempo real.\n\nDesarrollada para el curso de Desarrollo de Aplicaciones Móviles Nativas.\n\nIPN - ESCOM</string>
+    
+    <!-- Preferencias -->
+    <string name="pref_category_tracking">Rastreo</string>
+    <string name="pref_category_appearance">Apariencia</string>
+    <string name="pref_category_notifications">Notificaciones</string>
+    <string name="pref_category_data">Datos</string>
+</resources>

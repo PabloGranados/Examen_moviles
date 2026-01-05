@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== TEMA GUINDA (IPN) - Modo Oscuro ==================== -->
+    <style name="Theme.LocationTracker.Guinda" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Colores primarios -->
+        <item name="colorPrimary">@color/guinda_primary_dark_mode</item>
+        <item name="colorPrimaryDark">@color/guinda_primary_dark_dark_mode</item>
+        <item name="colorPrimaryVariant">@color/guinda_primary_variant_dark_mode</item>
+        <item name="colorOnPrimary">@color/guinda_on_primary_dark_mode</item>
+        
+        <!-- Colores secundarios -->
+        <item name="colorSecondary">@color/guinda_secondary_dark_mode</item>
+        <item name="colorSecondaryVariant">@color/guinda_secondary_variant_dark_mode</item>
+        <item name="colorOnSecondary">@color/guinda_on_secondary_dark_mode</item>
+        
+        <!-- Colores de superficie -->
+        <item name="android:colorBackground">@color/guinda_background_dark_mode</item>
+        <item name="colorSurface">@color/guinda_surface_dark_mode</item>
+        <item name="colorOnBackground">@color/guinda_on_background_dark_mode</item>
+        <item name="colorOnSurface">@color/guinda_on_surface_dark_mode</item>
+        
+        <!-- Color de error -->
+        <item name="colorError">@color/guinda_error_dark_mode</item>
+        <item name="colorOnError">@color/guinda_on_error_dark_mode</item>
+        
+        <!-- Barra de estado -->
+        <item name="android:statusBarColor">@color/guinda_status_bar_dark_mode</item>
+        <item name="android:navigationBarColor">@color/guinda_background_dark_mode</item>
+        
+        <!-- Estilos de componentes -->
+        <item name="materialCardViewStyle">@style/Widget.LocationTracker.CardView.Guinda.Dark</item>
+        <item name="materialButtonStyle">@style/Widget.LocationTracker.Button.Guinda.Dark</item>
+        <item name="toolbarStyle">@style/Widget.LocationTracker.Toolbar.Guinda.Dark</item>
+        <item name="floatingActionButtonStyle">@style/Widget.LocationTracker.FAB.Guinda.Dark</item>
+    </style>
+    
+    <!-- ==================== TEMA AZUL (ESCOM) - Modo Oscuro ==================== -->
+    <style name="Theme.LocationTracker.Azul" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Colores primarios -->
+        <item name="colorPrimary">@color/azul_primary_dark_mode</item>
+        <item name="colorPrimaryDark">@color/azul_primary_dark_dark_mode</item>
+        <item name="colorPrimaryVariant">@color/azul_primary_variant_dark_mode</item>
+        <item name="colorOnPrimary">@color/azul_on_primary_dark_mode</item>
+        
+        <!-- Colores secundarios -->
+        <item name="colorSecondary">@color/azul_secondary_dark_mode</item>
+        <item name="colorSecondaryVariant">@color/azul_secondary_variant_dark_mode</item>
+        <item name="colorOnSecondary">@color/azul_on_secondary_dark_mode</item>
+        
+        <!-- Colores de superficie -->
+        <item name="android:colorBackground">@color/azul_background_dark_mode</item>
+        <item name="colorSurface">@color/azul_surface_dark_mode</item>
+        <item name="colorOnBackground">@color/azul_on_background_dark_mode</item>
+        <item name="colorOnSurface">@color/azul_on_surface_dark_mode</item>
+        
+        <!-- Color de error -->
+        <item name="colorError">@color/azul_error_dark_mode</item>
+        <item name="colorOnError">@color/azul_on_error_dark_mode</item>
+        
+        <!-- Barra de estado -->
+        <item name="android:statusBarColor">@color/azul_status_bar_dark_mode</item>
+        <item name="android:navigationBarColor">@color/azul_background_dark_mode</item>
+        
+        <!-- Estilos de componentes -->
+        <item name="materialCardViewStyle">@style/Widget.LocationTracker.CardView.Azul.Dark</item>
+        <item name="materialButtonStyle">@style/Widget.LocationTracker.Button.Azul.Dark</item>
+        <item name="toolbarStyle">@style/Widget.LocationTracker.Toolbar.Azul.Dark</item>
+        <item name="floatingActionButtonStyle">@style/Widget.LocationTracker.FAB.Azul.Dark</item>
+    </style>
+    
+    <!-- ==================== Estilos de Componentes - Guinda Dark ==================== -->
+    <style name="Widget.LocationTracker.CardView.Guinda.Dark" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/guinda_card_background_dark_mode</item>
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.Button.Guinda.Dark" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/guinda_primary_dark_mode</item>
+        <item name="android:textColor">@color/guinda_on_primary_dark_mode</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.Toolbar.Guinda.Dark" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/guinda_surface_dark_mode</item>
+        <item name="titleTextColor">@color/guinda_on_surface_dark_mode</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.FAB.Guinda.Dark" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/guinda_primary_dark_mode</item>
+        <item name="tint">@color/guinda_on_primary_dark_mode</item>
+    </style>
+    
+    <!-- ==================== Estilos de Componentes - Azul Dark ==================== -->
+    <style name="Widget.LocationTracker.CardView.Azul.Dark" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/azul_card_background_dark_mode</item>
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.Button.Azul.Dark" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/azul_primary_dark_mode</item>
+        <item name="android:textColor">@color/azul_on_primary_dark_mode</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.Toolbar.Azul.Dark" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/azul_surface_dark_mode</item>
+        <item name="titleTextColor">@color/azul_on_surface_dark_mode</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.FAB.Azul.Dark" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/azul_primary_dark_mode</item>
+        <item name="tint">@color/azul_on_primary_dark_mode</item>
+    </style>
+</resources>

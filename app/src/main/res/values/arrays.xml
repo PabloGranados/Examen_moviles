@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Intervalos de actualización -->
+    <string-array name="update_intervals">
+        <item>10 segundos</item>
+        <item>60 segundos</item>
+        <item>5 minutos</item>
+    </string-array>
+    
+    <string-array name="update_interval_values">
+        <item>10000</item>
+        <item>60000</item>
+        <item>300000</item>
+    </string-array>
+    
+    <!-- Temas disponibles -->
+    <string-array name="themes">
+        <item>Tema Guinda (IPN)</item>
+        <item>Tema Azul (ESCOM)</item>
+    </string-array>
+    
+    <string-array name="theme_values">
+        <item>guinda</item>
+        <item>azul</item>
+    </string-array>
+</resources>

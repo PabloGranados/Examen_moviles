@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== TEMA GUINDA (IPN) - Modo Claro ==================== -->
+    <style name="Theme.LocationTracker.Guinda" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Colores primarios -->
+        <item name="colorPrimary">@color/guinda_primary</item>
+        <item name="colorPrimaryDark">@color/guinda_primary_dark</item>
+        <item name="colorPrimaryVariant">@color/guinda_primary_variant</item>
+        <item name="colorOnPrimary">@color/guinda_on_primary</item>
+        
+        <!-- Colores secundarios -->
+        <item name="colorSecondary">@color/guinda_secondary</item>
+        <item name="colorSecondaryVariant">@color/guinda_secondary_variant</item>
+        <item name="colorOnSecondary">@color/guinda_on_secondary</item>
+        
+        <!-- Colores de superficie -->
+        <item name="android:colorBackground">@color/guinda_background</item>
+        <item name="colorSurface">@color/guinda_surface</item>
+        <item name="colorOnBackground">@color/guinda_on_background</item>
+        <item name="colorOnSurface">@color/guinda_on_surface</item>
+        
+        <!-- Color de error -->
+        <item name="colorError">@color/guinda_error</item>
+        <item name="colorOnError">@color/guinda_on_error</item>
+        
+        <!-- Barra de estado -->
+        <item name="android:statusBarColor">@color/guinda_status_bar</item>
+        <item name="android:navigationBarColor">@color/guinda_primary_dark</item>
+        
+        <!-- Estilos de componentes -->
+        <item name="materialCardViewStyle">@style/Widget.LocationTracker.CardView.Guinda</item>
+        <item name="materialButtonStyle">@style/Widget.LocationTracker.Button.Guinda</item>
+        <item name="toolbarStyle">@style/Widget.LocationTracker.Toolbar.Guinda</item>
+        <item name="floatingActionButtonStyle">@style/Widget.LocationTracker.FAB.Guinda</item>
+    </style>
+    
+    <!-- ==================== TEMA AZUL (ESCOM) - Modo Claro ==================== -->
+    <style name="Theme.LocationTracker.Azul" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Colores primarios -->
+        <item name="colorPrimary">@color/azul_primary</item>
+        <item name="colorPrimaryDark">@color/azul_primary_dark</item>
+        <item name="colorPrimaryVariant">@color/azul_primary_variant</item>
+        <item name="colorOnPrimary">@color/azul_on_primary</item>
+        
+        <!-- Colores secundarios -->
+        <item name="colorSecondary">@color/azul_secondary</item>
+        <item name="colorSecondaryVariant">@color/azul_secondary_variant</item>
+        <item name="colorOnSecondary">@color/azul_on_secondary</item>
+        
+        <!-- Colores de superficie -->
+        <item name="android:colorBackground">@color/azul_background</item>
+        <item name="colorSurface">@color/azul_surface</item>
+        <item name="colorOnBackground">@color/azul_on_background</item>
+        <item name="colorOnSurface">@color/azul_on_surface</item>
+        
+        <!-- Color de error -->
+        <item name="colorError">@color/azul_error</item>
+        <item name="colorOnError">@color/azul_on_error</item>
+        
+        <!-- Barra de estado -->
+        <item name="android:statusBarColor">@color/azul_status_bar</item>
+        <item name="android:navigationBarColor">@color/azul_primary_dark</item>
+        
+        <!-- Estilos de componentes -->
+        <item name="materialCardViewStyle">@style/Widget.LocationTracker.CardView.Azul</item>
+        <item name="materialButtonStyle">@style/Widget.LocationTracker.Button.Azul</item>
+        <item name="toolbarStyle">@style/Widget.LocationTracker.Toolbar.Azul</item>
+        <item name="floatingActionButtonStyle">@style/Widget.LocationTracker.FAB.Azul</item>
+    </style>
+    
+    <!-- ==================== Estilos de Componentes - Guinda ==================== -->
+    <style name="Widget.LocationTracker.CardView.Guinda" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/guinda_card_background</item>
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.Button.Guinda" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/guinda_primary</item>
+        <item name="android:textColor">@color/guinda_on_primary</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.Button.Guinda.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/guinda_primary</item>
+        <item name="android:textColor">@color/guinda_primary</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.Toolbar.Guinda" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/guinda_primary</item>
+        <item name="titleTextColor">@color/guinda_on_primary</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.FAB.Guinda" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/guinda_primary</item>
+        <item name="tint">@color/guinda_on_primary</item>
+    </style>
+    
+    <!-- ==================== Estilos de Componentes - Azul ==================== -->
+    <style name="Widget.LocationTracker.CardView.Azul" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/azul_card_background</item>
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.Button.Azul" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/azul_primary</item>
+        <item name="android:textColor">@color/azul_on_primary</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.Button.Azul.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/azul_primary</item>
+        <item name="android:textColor">@color/azul_primary</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.Toolbar.Azul" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/azul_primary</item>
+        <item name="titleTextColor">@color/azul_on_primary</item>
+    </style>
+    
+    <style name="Widget.LocationTracker.FAB.Azul" parent="Widget.Material3.FloatingActionButton.Primary">
+        <item name="backgroundTint">@color/azul_primary</item>
+        <item name="tint">@color/azul_on_primary</item>
+    </style>
+    
+    <!-- ==================== Estilos Comunes ==================== -->
+    <style name="TextAppearance.LocationTracker.Headline" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textSize">@dimen/text_size_headline</item>
+        <item name="android:fontWeight">700</item>
+    </style>
+    
+    <style name="TextAppearance.LocationTracker.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">@dimen/text_size_title</item>
+        <item name="android:fontWeight">600</item>
+    </style>
+    
+    <style name="TextAppearance.LocationTracker.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textSize">@dimen/text_size_body</item>
+    </style>
+    
+    <style name="TextAppearance.LocationTracker.Coordinates" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textSize">@dimen/text_size_coordinates</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:fontWeight">500</item>
+    </style>
+    
+    <style name="TextAppearance.LocationTracker.Small" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">@dimen/text_size_small</item>
+    </style>
+    
+    <!-- Estilo para indicador de estado -->
+    <style name="StatusIndicator">
+        <item name="android:layout_width">@dimen/status_indicator_size</item>
+        <item name="android:layout_height">@dimen/status_indicator_size</item>
+    </style>
+    
+    <style name="StatusIndicator.Active">
+        <item name="android:background">@drawable/status_indicator_active</item>
+    </style>
+    
+    <style name="StatusIndicator.Inactive">
+        <item name="android:background">@drawable/status_indicator_inactive</item>
+    </style>
+</resources>

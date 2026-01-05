@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores base compartidos -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <!-- Tema Guinda (IPN) - Modo Claro -->
+    <color name="guinda_primary">#6D1A36</color>
+    <color name="guinda_primary_dark">#4A1225</color>
+    <color name="guinda_primary_variant">#8B2347</color>
+    <color name="guinda_secondary">#B8860B</color>
+    <color name="guinda_secondary_variant">#DAA520</color>
+    <color name="guinda_background">#FAFAFA</color>
+    <color name="guinda_surface">#FFFFFF</color>
+    <color name="guinda_error">#B00020</color>
+    <color name="guinda_on_primary">#FFFFFF</color>
+    <color name="guinda_on_secondary">#000000</color>
+    <color name="guinda_on_background">#1C1B1F</color>
+    <color name="guinda_on_surface">#1C1B1F</color>
+    <color name="guinda_on_error">#FFFFFF</color>
+    <color name="guinda_status_bar">#4A1225</color>
+    <color name="guinda_card_background">#FFFFFF</color>
+    <color name="guinda_divider">#E0E0E0</color>
+    
+    <!-- Tema Guinda (IPN) - Modo Oscuro -->
+    <color name="guinda_primary_dark_mode">#E8A0B5</color>
+    <color name="guinda_primary_dark_dark_mode">#6D1A36</color>
+    <color name="guinda_primary_variant_dark_mode">#CF6B8F</color>
+    <color name="guinda_secondary_dark_mode">#FFD54F</color>
+    <color name="guinda_secondary_variant_dark_mode">#FFC107</color>
+    <color name="guinda_background_dark_mode">#1C1B1F</color>
+    <color name="guinda_surface_dark_mode">#2D2D30</color>
+    <color name="guinda_error_dark_mode">#CF6679</color>
+    <color name="guinda_on_primary_dark_mode">#4A1225</color>
+    <color name="guinda_on_secondary_dark_mode">#000000</color>
+    <color name="guinda_on_background_dark_mode">#E6E1E5</color>
+    <color name="guinda_on_surface_dark_mode">#E6E1E5</color>
+    <color name="guinda_on_error_dark_mode">#000000</color>
+    <color name="guinda_status_bar_dark_mode">#1C1B1F</color>
+    <color name="guinda_card_background_dark_mode">#2D2D30</color>
+    <color name="guinda_divider_dark_mode">#424242</color>
+    
+    <!-- Tema Azul (ESCOM) - Modo Claro -->
+    <color name="azul_primary">#003366</color>
+    <color name="azul_primary_dark">#002244</color>
+    <color name="azul_primary_variant">#004488</color>
+    <color name="azul_secondary">#00A0DC</color>
+    <color name="azul_secondary_variant">#40C4FF</color>
+    <color name="azul_background">#FAFAFA</color>
+    <color name="azul_surface">#FFFFFF</color>
+    <color name="azul_error">#B00020</color>
+    <color name="azul_on_primary">#FFFFFF</color>
+    <color name="azul_on_secondary">#000000</color>
+    <color name="azul_on_background">#1C1B1F</color>
+    <color name="azul_on_surface">#1C1B1F</color>
+    <color name="azul_on_error">#FFFFFF</color>
+    <color name="azul_status_bar">#002244</color>
+    <color name="azul_card_background">#FFFFFF</color>
+    <color name="azul_divider">#E0E0E0</color>
+    
+    <!-- Tema Azul (ESCOM) - Modo Oscuro -->
+    <color name="azul_primary_dark_mode">#90CAF9</color>
+    <color name="azul_primary_dark_dark_mode">#003366</color>
+    <color name="azul_primary_variant_dark_mode">#64B5F6</color>
+    <color name="azul_secondary_dark_mode">#80DEEA</color>
+    <color name="azul_secondary_variant_dark_mode">#4DD0E1</color>
+    <color name="azul_background_dark_mode">#1C1B1F</color>
+    <color name="azul_surface_dark_mode">#2D2D30</color>
+    <color name="azul_error_dark_mode">#CF6679</color>
+    <color name="azul_on_primary_dark_mode">#002244</color>
+    <color name="azul_on_secondary_dark_mode">#000000</color>
+    <color name="azul_on_background_dark_mode">#E6E1E5</color>
+    <color name="azul_on_surface_dark_mode">#E6E1E5</color>
+    <color name="azul_on_error_dark_mode">#000000</color>
+    <color name="azul_status_bar_dark_mode">#1C1B1F</color>
+    <color name="azul_card_background_dark_mode">#2D2D30</color>
+    <color name="azul_divider_dark_mode">#424242</color>
+    
+    <!-- Colores de estado del rastreo -->
+    <color name="tracking_active">#4CAF50</color>
+    <color name="tracking_inactive">#9E9E9E</color>
+    <color name="tracking_error">#F44336</color>
+    
+    <!-- Colores del mapa -->
+    <color name="route_color">#FF5722</color>
+    <color name="marker_color">#2196F3</color>
+</resources>
